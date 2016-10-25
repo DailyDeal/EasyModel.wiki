@@ -5,7 +5,7 @@ The model contains information about the structure and validation of your data. 
 
 ## Features
 
-- [x] Rule-based model validation (Absence, exclusion, format, type, presence, unique and custom)
+- [x] Rule-based model validation (absence, exclusion, format, type, presence, unique and custom)
 - [x] Helpers / methods for quick actions or data transformations
 - [x] Access and control of data storages via supported add-ons
 - [x] Native ES6 class support with native getter and setters
