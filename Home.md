@@ -1,14 +1,16 @@
 # EasyModel
 > EasyModel provides a simple interfaces to validate data against a set of rules, add helper and transform functions and handles data access on data providers.
 
-The model contains information about the structure and validation of your data. In addiction you can provide helpers to to execute model based actions or return transformed data.
+A model on classes does not only provide some better understanding of data, it also protects data integrity and handles errors. The model contains information about the structure and validation of data. In addiction it can provide helpers to to execute model based actions or return transformed data.
+
+It's possible to generate fully functional forms to create or update data based on the model with [EasyForm](/DailyDeal/EasyForm).
 
 ## Features
 
-- [x] Rule-based model validation (absence, exclusion, format, type, presence, unique and custom)
-- [x] Helpers / methods for quick actions or data transformations
-- [x] Access and control of data storages via supported add-ons
-- [x] Native ES6 class support with native getter and setters
+- [ ] Rule-based model validation (absence, exclusion, format, type, presence, unique and custom)
+- [ ] Helpers / methods for quick actions or data transformations
+- [ ] Access and control of data storages via supported add-ons
+- [ ] Native ES6 class support with native getter and setters
 - [ ] Data relations between objects
 
 ## Installation
@@ -41,6 +43,21 @@ var book = new Book({
   pages: 100
 });
 ```
+
+## Validation
+
+Every property of a model has its own validation mechanisms, that gets executed when data is written to the object. The following rule-based model validations are available on EasyModel:
+
+- **Pattern:** `RegEx`<br/>
+  Validate inserted data against a provided Regular Expression, similar to the HTML5 `pattern` property.
+- **Length:** `Number`<br/>
+  The provided data for this field might not extend the given length in characters.
+- **Type:** `String`<br/>
+  EasyModel provides an amazing set of predefined types for easy handling of data like phone numbers, creditcards, email addresses, numbers or default strings. There is a full [list of supported types](#).
+- **Required:** `Boolean`<br/>
+  By setting this option to `true` this property will be required to create or update an object with this model.
+- **Validator:** `Function`<br/>
+  The validator function gets executed at the end of all other validations. Based on its return value it decides if the validation succeeds.
 
 ## Getter & Setter
 
