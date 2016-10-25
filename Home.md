@@ -11,9 +11,15 @@ The model contains information about the structure and validation of your data. 
 - [x] Native ES6 class support with native getter and setters
 - [ ] Data relations between objects
 
-## Defining a model
+## Installation
 
-The class of the model will extend the EasyModel base class and extend it with a model definition and some optional helper functions.
+```CoffeeScript
+$ npm install easymodel 
+```
+
+## Basic Usage
+
+The class of the model will extend the EasyModel base class. It provides the model definition and some optional helper functions.
 
 ```js
 class Book extends EasyModel {
