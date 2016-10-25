@@ -1,7 +1,7 @@
 # EasyModel
 > EasyModel provides a simple interfaces to validate data against a set of rules, add helper and transform functions and handles data access on data providers.
 
-A model on classes does not only provide some better understanding of data, it also protects data integrity and handles errors. The model contains information about the structure and validation of data. In addiction it can provide helpers to to execute model based actions or return transformed data.
+A model on classes does not only provide some better understanding of data, it also protects data integrity and handles errors. The model contains information about the structure and validation of data. In addition it can provide helpers to to execute model based actions or return transformed data.
 
 It's possible to generate fully functional forms to create or update data based on the model with [EasyForm](/DailyDeal/EasyForm).
 
