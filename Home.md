@@ -64,7 +64,7 @@ Every property of a model has its own validation mechanisms, that gets executed 
 ```js
 {
   title: 'text',
-  pages: 'numbers'
+  pages: 'number'
 }
 ```
 
