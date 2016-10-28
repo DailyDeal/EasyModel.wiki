@@ -59,6 +59,33 @@ Every property of a model has its own validation mechanisms, that gets executed 
 - **Validator:** `Function`<br/>
   The validator function gets executed at the end of all other validations. Based on its return value it decides if the validation succeeds.
 
+### Simple Type-Based Validation
+
+```js
+{
+  title: 'text',
+  pages: 'numbers'
+}
+```
+
+### Extended Validation
+```js
+{
+  title: {
+    type: 'text',
+    validator: function(value) { return true; },
+    required: true,
+    length: 200
+  },
+  pages: {
+    type: 'number',
+    pattern: /\d*/
+    required: true
+  }
+}
+```
+    
+
 ## Getter & Setter
 
 ```js
